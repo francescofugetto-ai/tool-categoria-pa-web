@@ -241,10 +241,11 @@ html.js.motore-ko #nomotore{display:block}
 <header class="hero">
   <div class="kicker">Strumento · Ipertensione arteriosa · ESC 2024</div>
   <h1 class="headline">Pressione arteriosa — in che categoria è, come si conferma, e se si tratta</h1>
-  <p class="lede"><strong>Come si usa.</strong> Il passo 1 raccoglie le misure: in ambulatorio sempre, a domicilio (HBPM) e con l'Holter pressorio (ABPM, media diurna) se ci sono. Il passo 2 dà la <strong>categoria</strong> con la soglia della modalità che l'ha decisa; il passo 3 dice <strong>come e quando confermarla</strong>. Nella PA elevata il passo 4 percorre la <strong>stratificazione del rischio</strong> (Fig. 9) e il passo 5 dà la <strong>decisione</strong>: solo stile di vita, farmaco dopo 3 mesi, farmaco subito. Il passo 6 dà il <strong>bersaglio</strong> e, se il paziente è già in terapia, se ci è arrivato. <strong>Azzera</strong>, in alto, ricomincia.</p>
+  <p class="lede"><strong>Come si usa.</strong> Il passo 1 raccoglie le misure: in ambulatorio sempre, a domicilio (HBPM) e con l'Holter pressorio (ABPM, media diurna) se ci sono. Il passo 2 dà la <strong>categoria</strong> con la soglia della modalità che l'ha decisa; il passo 3 dice <strong>come e quando confermarla</strong>. Nella PA elevata il passo 4 percorre la <strong>stratificazione del rischio</strong> (Fig. 9) e il passo 5 dà la <strong>decisione</strong>: solo stile di vita, farmaco dopo 3 mesi, farmaco subito; con eGFR &lt;30 e 130–139/80–89 si decide sulla persona. Il passo 6 dà il <strong>bersaglio</strong> e, se il paziente è già in terapia, se ci è arrivato. <strong>Azzera</strong>, in alto, ricomincia.</p>
   <div class="meta-row">
     <span class="meta-chip"><strong>Fonte</strong> 2024 ESC Guidelines for the management of elevated blood pressure and hypertension</span>
     <span class="meta-chip"><strong>Calcolo</strong> Tab. 5 p. 3933 · Fig. 6 p. 3937 · Fig. 7 p. 3938 · Fig. 9 p. 3942 · Rec. Table 6 e Fig. 10 pp. 3943–3944 · Tab. 14 e Rec. Table 17 p. 3963 · Rec. Table 18 p. 3966</span>
+    <span class="meta-chip"><strong>Farmaco e bersaglio con eGFR &lt;30</strong> ESC 2026 cuore e rene, Rec. Table 9, p. 26</span>
   </div>
 </header>
 
@@ -305,7 +306,7 @@ html.js.motore-ko #nomotore{display:block}
     </span>
   </div>
   <div class="row">
-    <span class="fl">eGFR <small>mL/min/1,73 m²</small></span>
+    <span class="fl">eGFR <small>mL/min/1,73 m²; sotto 30 cambia il bersaglio</small></span>
     <input type="text" autocomplete="off" id="egfr" min="1" max="200" step="1" inputmode="numeric" placeholder="es. 75">
     <span class="fl">ACR <small>mg/g (3 mg/mmol = 30 mg/g)</small></span>
     <input type="text" autocomplete="off" id="acr" min="0" max="5000" step="1" inputmode="numeric" placeholder="es. 12">
@@ -357,7 +358,7 @@ html.js.motore-ko #nomotore{display:block}
 </div>
 <div class="card" id="outRischio"></div>
 
-<div class="stage"><span class="stage-n">5</span><span class="stage-t">Si tratta?</span><span class="stage-w">Tab. 14 e Rec. Table 17, p. 3963</span></div>
+<div class="stage"><span class="stage-n">5</span><span class="stage-t">Si tratta?</span><span class="stage-w">Tab. 14 e Rec. Table 17, p. 3963 · eGFR &lt;30: anche ESC 2026, p. 26</span></div>
 <div class="card">
   <h3>Chi aspetta i 140/90 per il farmaco <span class="pg">Rec. Table 17 p. 3963</span></h3>
   <label class="chk"><input type="checkbox" id="fragile"><span>Fragilità moderata-severa clinicamente significativa</span></label>
@@ -367,7 +368,7 @@ html.js.motore-ko #nomotore{display:block}
 </div>
 <div class="card" id="outDec"></div>
 
-<div class="stage"><span class="stage-n">6</span><span class="stage-t">Il bersaglio</span><span class="stage-w">Rec. Table 18 p. 3966 · Fig. 20 p. 3965</span></div>
+<div class="stage"><span class="stage-n">6</span><span class="stage-t">Il bersaglio</span><span class="stage-w">Rec. Table 18 p. 3966 · Fig. 20 p. 3965 · eGFR &lt;30: ESC 2026, p. 26</span></div>
 <div class="card">
   <div class="row">
     <span class="fl">In terapia antipertensiva</span>
@@ -387,7 +388,7 @@ html.js.motore-ko #nomotore{display:block}
 <div class="card"><h3>Limiti</h3><ul class="limiti" id="limiti"></ul></div>
 
 <div class="foot">
-  <strong>Fonte.</strong> McEvoy JW, Touyz RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. <em>Eur Heart J</em> 2024;45:3912–4018, doi:10.1093/eurheartj/ehae178 — soglie per modalità (Tab. 5, p. 3933), categorie (Fig. 6, p. 3937; Rec. Table 2, p. 3936), condizioni che bastano (Fig. 7, p. 3938), SCORE2 e modificatori (Rec. Table 3, p. 3939; Rec. Table 4 e § 6.4.3, p. 3941; Fig. 8, p. 3940), stratificazione (Fig. 9, p. 3942), screening e conferma (Rec. Table 5–6 e testo § 7.1–7.2, p. 3943; Fig. 10, p. 3944), decisione (Tab. 14, testo § 8.4 e Rec. Table 17, p. 3963; Rec. Table 16, p. 3962), bersaglio (testo § 8.5.2, pp. 3964–3965; Fig. 20, p. 3965; Rec. Table 18, p. 3966), giovani adulti (Rec. Table 21, p. 3969). Ogni esito porta la pagina.<br><br>
+  <strong>Fonte.</strong> McEvoy JW, Touyz RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. <em>Eur Heart J</em> 2024;45:3912–4018, doi:10.1093/eurheartj/ehae178 — soglie per modalità (Tab. 5, p. 3933), categorie (Fig. 6, p. 3937; Rec. Table 2, p. 3936), condizioni che bastano (Fig. 7, p. 3938), SCORE2 e modificatori (Rec. Table 3, p. 3939; Rec. Table 4 e § 6.4.3, p. 3941; Fig. 8, p. 3940), stratificazione (Fig. 9, p. 3942), screening e conferma (Rec. Table 5–6 e testo § 7.1–7.2, p. 3943; Fig. 10, p. 3944), decisione (Tab. 14, testo § 8.4 e Rec. Table 17, p. 3963; Rec. Table 16, p. 3962), bersaglio (testo § 8.5.2, pp. 3964–3965; Fig. 20, p. 3965; Rec. Table 18, p. 3966), giovani adulti (Rec. Table 21, p. 3969), malattia renale (Rec. Table 26, p. 3976). 2026 ESC Guidelines for the management of cardiovascular disease and chronic kidney disease (ESC 2026 cuore e rene), Rec. Table 9 (p. 26) e testo a p. 25, per il farmaco e il bersaglio con la malattia renale; dopo un ictus p. 56, nel trapianto p. 72. Ogni esito porta la pagina.<br><br>
   Strumento personale di studio e consultazione: <strong>non sostituisce il giudizio clinico</strong>. Non indica farmaci né dosi. Non salva i dati e non li invia in rete.
 </div>
 
@@ -425,7 +426,21 @@ html.js.motore-ko #nomotore{display:block}
        <3 anni (IIb C); diastolica 70-79 se sistolica a bersaglio e diastolica
        >=80 (IIb C).
      Rec. Table 21 p. 3969 — <40 anni: SCORE2 non validato, HMOD (IIb B);
-       cause secondarie se ipertensione prima dei 40 (I B). */
+       cause secondarie se ipertensione prima dei 40 (I B).
+     Farmaco con eGFR <30 e 130-139/80-89: nessuna fonte lo decide, si decide
+       sulla persona (scelta del medico, 25/12/2026, come nel Tool Rischio
+       diabete). ESC 2024 Rec. Table 26 p. 3976: malattia renale moderata o grave,
+       farmaco da 130/80 se ben tollerato (I A); testo p. 3963: oltre 140/90 se la
+       vita e' <3 anni per rischi concorrenti, eGFR <30 compreso; ESC 2026 Rec.
+       Table 9 p. 26: farmaco da 130/80 con eGFR >=30 (I A).
+     Bersaglio con la malattia renale cronica:
+       ESC 2026 cuore e rene, Rec. Table 9 p. 26 — eGFR >=30: sistolica 120-129
+         se tollerata (I A); eGFR <30: bersaglio individuale (I C). Testo p. 25:
+         sotto 30 la classe I per il 120-129 non e' possibile, ma sembra
+         ragionevole per molti; contano fragilita', comorbidita', tolleranza.
+       ESC 2024, Rec. Table 26 p. 3976 — 120-129 con eGFR >30, individuale con
+         eGFR piu' basso o trapianto renale, tutto in una riga sola I A.
+       Vale la 2026: piu' recente, e parla di questo rene. A 30 esatti: 120-129. */
   var SOGLIE = {
     amb:  { el:[120, 70], ht:[140, 90], nome:"in ambulatorio", fonte:"Tab. 5 p. 3933" },
     hbpm: { el:[120, 70], ht:[135, 85], nome:"a domicilio (HBPM)", fonte:"Tab. 5 p. 3933" },
@@ -526,6 +541,13 @@ html.js.motore-ko #nomotore{display:block}
   }
 
   /* Passo 4: Fig. 9. aum: true | false | null. passi: il percorso. */
+  /* eGFR e ACR vuoti non valgono «normali»: il passo 4 dice quale manca, accanto a «nessuna condizione» (decisione del medico, 25/12/2026) */
+  function renaliVuoti(s) {
+    var m = [];
+    if (s.egfr === null) m.push("eGFR");
+    if (s.acr === null) m.push("ACR");
+    return m.length ? " (<b>" + m.join(" e ") + (m.length > 1 ? " non inseriti" : " non inserito") + "</b>)" : "";
+  }
   function rischio(s) {
     var c = condizioni(s), passi = [];
     if (s.egfr !== null && (s.egfr < 1 || s.egfr > 200)) return { aum:null, perche:"eGFR fuori dal dominio (1–200)" };
@@ -542,9 +564,9 @@ html.js.motore-ko #nomotore{display:block}
       if (s.score === null) return { aum:null, perche:"serve lo SCORE2-Diabetes", passi:passi, dm:true };
     } else {
       if (s.eta === null) return { aum:null, perche:"serve l'età" };
-      if (s.eta < ETA_SCORE) return { aum:false, via:"giovane", passi:["Nessuna condizione che basta da sola; sotto i 40 anni lo <b>SCORE2 non è validato</b>: la ricerca dell'HMOD si può considerare per riclassificare " + cor("IIb", "B") + pg("Rec. Table 21 p. 3969")] };
+      if (s.eta < ETA_SCORE) return { aum:false, via:"giovane", passi:["Nessuna condizione che basta da sola" + renaliVuoti(s) + "; sotto i 40 anni lo <b>SCORE2 non è validato</b>: la ricerca dell'HMOD si può considerare per riclassificare " + cor("IIb", "B") + pg("Rec. Table 21 p. 3969")] };
       mdl = s.eta >= ETA_OP ? "SCORE2-OP" : "SCORE2";
-      passi.push("Nessuna condizione che basta da sola: si calcola lo <b>" + mdl + "</b> " + cor("I", "B") + pg("Rec. Table 3 p. 3939; Fig. 9 p. 3942"));
+      passi.push("Nessuna condizione che basta da sola" + renaliVuoti(s) + ": si calcola lo <b>" + mdl + "</b> " + cor("I", "B") + pg("Rec. Table 3 p. 3939; Fig. 9 p. 3942"));
       if (s.score === null) return { aum:null, perche:"serve lo " + mdl, passi:passi };
     }
     if (s.score < 0 || s.score > 100) return { aum:null, perche:"rischio fuori dal dominio (0–100%)", passi:passi };
@@ -631,6 +653,11 @@ html.js.motore-ko #nomotore{display:block}
       return { esito:"sv", chip:"solo stile di vita", c:"I", l:"B", prov:prov,
         testo:"Rischio non aumentato: <b>solo stile di vita</b> " + cor("I", "B") + ", e <b>rivalutare PA e rischio a un anno</b> " + cor("IIa", "C"), fonte:"Rec. Table 17 p. 3963; Rec. Table 5 p. 3943; Fig. 9 p. 3942" };
     }
+    /* eGFR < 30 e 130-139/80-89: le fonti non lo decidono (scelta del medico, 25/12/2026); viene prima di eta', fragilita' e le altre, che restano scritte accanto, come nel Tool Rischio diabete */
+    if (s.egfr !== null && s.egfr >= 1 && s.egfr < EGFR_30 && s.pas !== null && s.pad !== null && (s.pas >= S_130 || s.pad >= D_80))
+      return { esito:"persona", chip:"si decide sulla persona", prov:prov, anche:g, diaSolo:(s.pas < S_130 && s.pad >= D_80) };
+    /* eGFR < 30 senza la PA d'ambulatorio: la si chiede anche con eta', fragilita' e le altre, perche' da 130/80 in su si decide sulla persona */
+    if (s.egfr !== null && s.egfr >= 1 && s.egfr < EGFR_30 && (s.pas === null || s.pad === null)) return { esito:null, perche:"la soglia 130/80 la fonte la dà in PA d'ambulatorio: serve quella" };
     if (g.length) return { esito:"sv", chip:"stile di vita, farmaco solo da 140/90", c:"IIa", l:"B", prov:prov, g:g,
       testo:"Rischio aumentato, ma con " + g.join(", ") + " il farmaco <b>si considera solo da ≥140/90</b>: nella PA elevata, stile di vita", fonte:"Rec. Table 17 p. 3963" };
     if (s.pas === null || s.pad === null) return { esito:null, perche:"la soglia 130/80 la fonte la dà in PA d'ambulatorio: serve quella" };
@@ -647,9 +674,17 @@ html.js.motore-ko #nomotore{display:block}
     var trattato = ter || (d.esito === "subito" || d.esito === "tre" || d.esito === "considerare");
     if (!ter && d.esito === "prev") return { tipo:"ne", chip:"mantenere &lt;120/70", testo:"PA non elevata: <b>mantenerla sotto 120/70</b>", fonte:"Tab. 14 p. 3963" };
     if (!ter && d.esito === null) return { tipo:null, perche:"il bersaglio si dà quando c'è una decisione (passo 5) o una terapia in corso" };
-    var g = [], fr = s.fragile || s.vita, oa = s.orto || (s.eta !== null && s.eta >= ETA_85);
+    var fr = s.fragile || s.vita, oa = s.orto || (s.eta !== null && s.eta >= ETA_85);
+    var renOk = s.egfr !== null && s.egfr >= 1 && s.egfr <= 200;
     var t;
-    if (s.intoll) t = { tipo:"alara", chip:"ALARA", c:"I", l:"A", sMax:null,
+    if (renOk && s.egfr < EGFR_30) {
+      var largo = gruppo(s);
+      t = { tipo:"ind", chip:"su misura", c:"I", l:"C", sMax:null,
+        testo:"Con eGFR &lt;30 il <b>bersaglio si decide sulla persona</b>, guardando fragilità, altre malattie e tolleranza" + pk("Rec. Table 9, p. 26; testo p. 25") + ". Una sistolica di <b>120–129 sembra ragionevole per molti</b>, ma sotto 30 la fonte non le dà la classe I: i dati degli studi sono pochi" + pk("p. 25") + ". Il bersaglio su misura lo chiede anche la ESC 2024, per cui è I A; qui vale la classe della 2026, più recente", fonte:"Rec. Table 26, p. 3976" };
+      if (largo.length) t.anche = "Qui ci sono anche ragioni per un bersaglio più largo: <b>" + largo.join(", ") + "</b>" + pg("Rec. Table 18 p. 3966") + ".";
+      if (s.intoll) t.mal = "La terapia è mal tollerata: conta nel decidere. La ESC 2024 in questi casi punta alla sistolica <b>più bassa ragionevolmente ottenibile</b> (ALARA)" + pg("Rec. Table 18 p. 3966") + ".";
+    }
+    else if (s.intoll) t = { tipo:"alara", chip:"ALARA", c:"I", l:"A", sMax:null,
       testo:"Terapia mal tollerata, 120–129 non raggiungibile: sistolica <b>più bassa ragionevolmente ottenibile</b> (ALARA), preferibilmente &lt;140", fonte:"Rec. Table 18 p. 3966; Fig. 20 p. 3965" };
     else if (fr) t = { tipo:"lento90", chip:"&lt;140/90", c:"IIb", l:"C", sMax:T_140, dMax:T_90,
       testo:"Con " + (s.fragile ? "fragilità moderata-severa" : "") + (s.fragile && s.vita ? " e " : "") + (s.vita ? "aspettativa di vita &lt;3 anni" : "") + ": bersaglio <b>personalizzato e più permissivo</b>, per esempio &lt;140/90", fonte:"Rec. Table 18 p. 3966" };
@@ -657,7 +692,11 @@ html.js.motore-ko #nomotore{display:block}
       testo:"Con " + (s.orto ? "ipotensione ortostatica sintomatica prima della terapia" : "") + (s.orto && s.eta >= ETA_85 ? " e " : "") + (s.eta >= ETA_85 ? "età ≥85 anni" : "") + ": bersaglio sistolico <b>personalizzato e più permissivo</b>, per esempio &lt;140", fonte:"Rec. Table 18 p. 3966" };
     else t = { tipo:"std", chip:"PAS 120–129", c:"I", l:"A", sMax:T_HI,
       testo:"Sistolica in terapia <b>120–129 mmHg</b>, se la terapia è ben tollerata; 120 è il punto migliore dell'intervallo", fonte:"Rec. Table 18 p. 3966; Fig. 20 p. 3965" };
-    if (fr && oa && !s.intoll) t.anche = "Vale anche la riga IIa C (&lt;140 con ortostatica o ≥85 anni); lo strumento usa la più permissiva, &lt;140/90.";
+    if (t.tipo !== "ind" && fr && oa && !s.intoll) t.anche = "Vale anche la riga IIa C (&lt;140 con ortostatica o ≥85 anni); lo strumento usa la più permissiva, &lt;140/90.";
+    /* un eGFR che manca non vale «sopra 30»: dove il bersaglio e' 120-129 o ALARA (I A) si chiede */
+    if (!renOk && (t.tipo === "std" || t.tipo === "alara")) t.prov = s.egfr === null ? "manca l'eGFR (passo 4)" : "l'eGFR del passo 4 è fuori dal dominio (1–200)";
+    if (t.tipo === "std" && renOk && (s.egfr < EGFR_CKD || (s.acr !== null && s.acr >= ACR_CKD)))
+      t.rene = "Vale anche con questa malattia renale, perché l'eGFR è da 30 in su " + cor("I", "A") + pk("Rec. Table 9, p. 26") + (s.egfr === EGFR_30 ? ". A 30 esatti le due fonti non coincidono: la ESC 2024 scrive «&gt;30»" + pg("p. 3976") + ", la 2026 «≥30», e vale la più recente" : "") + ".";
     t.trattato = trattato;
     if (!trattato) { t.soloSV = true; return t; }
     if (!ter) return t;
@@ -665,7 +704,10 @@ html.js.motore-ko #nomotore{display:block}
     if (c.err) { t.verifica = { esito:null, perche:"PA in terapia: " + c.err }; return t; }
     if (!c.v) { t.verifica = { esito:null, perche:"serve la PA in terapia per dire se è a bersaglio" }; return t; }
     var v = {};
-    if (t.tipo === "alara") {
+    if (t.tipo === "ind") {
+      v.esito = "ind";
+      v.testo = "PA in terapia " + s.tpas + "/" + s.tpad + ": con eGFR &lt;30 " + (s.tpas < T_LO ? "se cambiare la terapia" : "se intensificare") + " <b>si decide sulla persona</b>" + (s.tpas < T_LO ? ". La sistolica è sotto 120: cercare sintomi o segni di ipotensione" + pg("Fig. 20 p. 3965") : (s.tpas <= T_HI ? ". È dentro il 120–129 che sembra ragionevole per molti" + pk("p. 25") : ""));
+    } else if (t.tipo === "alara") {
       v.esito = s.tpas < T_140 ? "ok" : "sopra";
       v.testo = s.tpas < T_140 ? "Sistolica " + s.tpas + ": sotto 140, dentro l'indicazione «preferibilmente &lt;140» del principio ALARA" : "Sistolica " + s.tpas + ": ancora ≥140; il principio ALARA chiede la più bassa ottenibile, preferibilmente &lt;140";
     } else if (t.tipo === "std") {
@@ -686,6 +728,7 @@ html.js.motore-ko #nomotore{display:block}
 
   function fmt(x) { return String(Math.round(x * 10) / 10).replace(".", ","); }
   function pg(p) { return ' <span class="pg">ESC 2024, ' + p + "</span>"; }
+  function pk(p) { return ' <span class="pg">ESC 2026 cuore e rene, ' + p + "</span>"; }
   function cor(c, l) { var k = { "I":"c1", "IIa":"c2a", "IIb":"c2b", "III":"c3" }[c]; return '<span class="cor ' + k + '">' + c + "</span>" + (l ? ' <span class="cor ' + k + '" style="opacity:.85">' + l + "</span>" : ""); }
 
   /* ═══ STATO E DISEGNO ═════════════════════════════════════════════════ */
@@ -781,10 +824,19 @@ html.js.motore-ko #nomotore{display:block}
     var hd = "";
     if (cf.emergenza) hd += nota("stop", "Prima di tutto: <b>escludere l'emergenza ipertensiva</b> (passo 3).");
     if (d.esito) {
-      var dk = { prev:"k0", sv:"k1", svi:"k1", tre:"k3", subito:"k4", considerare:"k3" }[d.esito];
+      var dk = { prev:"k0", sv:"k1", svi:"k1", tre:"k3", subito:"k4", considerare:"k3", persona:"k2" }[d.esito];
       hd += '<div class="esito">' + chip(dk, d.chip) + (d.c ? cor(d.c, d.l) : "") + "</div>";
-      hd += nota(d.esito === "subito" || d.esito === "tre" ? "ok" : "info", d.testo + pg(d.fonte) + ".");
+      if (d.esito === "persona") hd += nota("", "<b>" + (k.mod === "amb" ? s.pas + "/" + s.pad + " con eGFR &lt;30" : "PA elevata alla misura fuori ambulatorio (in ambulatorio " + s.pas + "/" + s.pad + "), con eGFR &lt;30") + ": da quale pressione cominciare il farmaco non lo decidono le fonti.</b> Si decide sulla persona, con lo stile di vita comunque. Le tre righe:") +
+        '<div class="passi">' + [
+          "<b>ESC 2024, malattia renale moderata o grave</b>: farmaco da 130/80 confermata, se ben tollerato (classe I, livello A)" + pg("Rec. Table 26, p. 3976") + ".",
+          "<b>ESC 2024, testo</b>: per il farmaco aspetta oltre 140/90 se l'aspettativa di vita è sotto i 3 anni per rischi concorrenti, e fra questi nomina l'eGFR &lt;30" + pg("p. 3963") + ".",
+          "<b>ESC 2026 cuore e rene</b>: farmaco da 130/80 confermata, ma solo con eGFR da 30 in su (classe I, livello A)" + pk("Rec. Table 9, p. 26") + "."
+        ].map(function (x) { return '<div class="passo"><span class="ico">·</span><span class="tx">' + x + "</span></div>"; }).join("") + "</div>";
+      else hd += nota(d.esito === "subito" || d.esito === "tre" ? "ok" : "info", d.testo + pg(d.fonte) + ".");
+      if (d.esito === "persona" && d.anche.length) hd += nota("", "Qui ci sono anche ragioni per aspettare 140/90: <b>" + d.anche.join(", ") + "</b> " + cor("IIa", "B") + pg("Rec. Table 17 p. 3963") + ".");
+      if (d.esito === "persona") hd += nota("info", "Se scegli il farmaco: nella PA elevata la fonte indica di considerare l'<b>avvio con un solo farmaco</b>, titolazione più lenta e dosi più basse" + pg("§ 8.3.5 p. 3962; Rec. Table 16 p. 3962") + ". Anche il <b>bersaglio</b> è su misura: passo 6.");
       if (d.prov) hd += nota("", "<b>Provvisoria</b>: la Tab. 14 decide sulla categoria <b>confermata</b>; vale se la conferma (passo 3) dà la stessa categoria" + pg("Tab. 14 p. 3963") + ".");
+      if (s.egfr === null && (d.esito === "tre" || (d.esito === "sv" && d.g && s.pas !== null && s.pad !== null && (s.pas >= S_130 || s.pad >= D_80)))) hd += nota("", "<b>Provvisoria</b>: manca l'eGFR (passo 4). Sotto 30, con questa pressione, se iniziare il farmaco <b>si decide sulla persona</b>" + pk("Rec. Table 9, p. 26") + ".");
       if (d.esito === "subito") hd += nota("info", "Per la maggior parte dei pazienti con ipertensione confermata la terapia iniziale è una <b>combinazione</b> " + cor("I", "B") + pg("Rec. Table 16 p. 3962") + ": classi, combinazioni e dosi nella scheda e nel prontuario terapie. Controlli ogni 1–3 mesi fino al controllo, preferibilmente entro 3 mesi" + pg("§ 8.4 p. 3962") + ".");
       if (d.esito === "considerare") hd += nota("info", "In questi pazienti si considera di <b>iniziare con un solo farmaco</b>, con titolazione più lenta e dosi più basse" + pg("§ 8.3.5 p. 3962; Rec. Table 16 p. 3962") + ". Classi e dosi: nella scheda e nel prontuario terapie.");
       if (d.esito === "tre") hd += nota("info", "Nella PA elevata con indicazione al trattamento la fonte indica di considerare l'<b>avvio con un solo farmaco</b>, titolazione più lenta e dosi più basse" + pg("§ 8.3.5 p. 3962; Rec. Table 16 p. 3962") + ". Classi e dosi: nella scheda e nel prontuario terapie.");
@@ -792,7 +844,7 @@ html.js.motore-ko #nomotore{display:block}
       if (d.esito === "sv" && !d.g && !d.giovane) hd += nota("", "Senza una raccomandazione formale: se lo stile di vita non funziona dopo 6–12 mesi e la PA resta fra 130/80 e &lt;140/90, il farmaco <b>si può discutere</b> caso per caso anche nel rischio più basso" + pg("§ 8.4 p. 3963") + ".");
       if (d.g && k.cat === "el") hd += nota("info", "La raccomandazione vale per ogni età, ma nella PA elevata l'avvio del farmaco resta sempre una scelta clinica individuale e condivisa" + pg("§ 8.4 p. 3963") + ".");
       if (k.cat === "ht" && s.eta !== null && s.eta < ETA_SCORE) hd += nota("info", "Ipertensione prima dei 40 anni: <b>ricerca completa delle cause secondarie</b> " + cor("I", "B") + "; nel giovane obeso si comincia dalla valutazione dell'apnea ostruttiva del sonno" + pg("Rec. Table 21 p. 3969") + ".");
-      if (s.egfr !== null && s.egfr < EGFR_30 && !s.vita && k.cat !== "ne") hd += nota("", "eGFR &lt;30: il testo lo cita fra i rischi competitivi che possono limitare l'aspettativa di vita, e quindi fra i motivi per aspettare i 140/90 e per un bersaglio più permissivo" + pg("pp. 3963, 3965") + ". Non è automatico: se lo ritieni il caso, spunta «aspettativa di vita limitata».");
+      if (s.egfr !== null && s.egfr >= 1 && s.egfr < EGFR_30 && !s.vita && k.cat !== "ne" && d.esito !== "persona") hd += nota("", "eGFR &lt;30: il testo lo cita fra i rischi competitivi che possono limitare l'aspettativa di vita, e quindi fra i motivi per aspettare i 140/90" + pg("p. 3963") + ". Questo non è automatico: se lo ritieni il caso, spunta «aspettativa di vita limitata». Il <b>bersaglio</b> invece con eGFR &lt;30 è già su misura: passo 6.");
       if (s.ter === "si" && k.cat !== "ne") hd += nota("info", "In terapia: la decisione qui sopra si legge sulla PA <b>prima</b> del trattamento. La terapia va <b>mantenuta per tutta la vita</b>, anche oltre gli 85 anni, se tollerata " + cor("I", "A") + pg("Rec. Table 17 p. 3963") + ".");
     } else {
       hd += vuoto(d.perche);
@@ -806,22 +858,25 @@ html.js.motore-ko #nomotore{display:block}
     if (t.tipo === null) ht += vuoto(t.perche);
     else if (t.tipo === "ne") ht += '<div class="esito">' + chip("k0", t.chip) + "</div>" + nota("info", t.testo + pg(t.fonte) + ".");
     else {
-      ht += '<div class="esito">' + chip("k1", t.chip) + cor(t.c, t.l) + (t.soloSV ? '<span class="muted">obiettivo anche con il solo stile di vita (Tab. 14)</span>' : "") + "</div>";
+      ht += '<div class="esito">' + chip(t.tipo === "ind" ? "k2" : "k1", t.chip) + cor(t.c, t.l) + (t.prov ? chip("kx", "provvisorio") : "") + (t.soloSV && t.tipo !== "ind" ? '<span class="muted">obiettivo anche con il solo stile di vita (Tab. 14)</span>' : "") + "</div>";
       ht += nota("info", t.testo + pg(t.fonte) + ".");
+      if (t.prov) ht += nota("", "<b>Bersaglio provvisorio</b>: " + t.prov + ". Sotto 30 il bersaglio si decide sulla persona" + pk("p. 26") + ".");
+      if (t.rene) ht += '<div class="muted" style="font-size:12.5px;margin-top:6px">' + t.rene + "</div>";
       if (t.anche) ht += nota("", t.anche);
-      if (t.tipo !== "alara") ht += '<div class="muted" style="font-size:12.5px;margin-top:6px">Se la terapia è mal tollerata e il bersaglio non si raggiunge: principio ALARA, la sistolica più bassa ragionevolmente ottenibile ' + cor("I", "A") + pg("Rec. Table 18 p. 3966") + ".</div>";
+      if (t.mal) ht += nota("", t.mal);
+      if (t.tipo !== "alara" && t.tipo !== "ind") ht += '<div class="muted" style="font-size:12.5px;margin-top:6px">Se la terapia è mal tollerata e il bersaglio non si raggiunge: principio ALARA, la sistolica più bassa ragionevolmente ottenibile ' + cor("I", "A") + pg("Rec. Table 18 p. 3966") + ".</div>";
       if (t.verifica) {
         var v = t.verifica;
         if (v.esito === null) ht += vuoto(v.perche);
         else {
-          var vk = v.esito === "ok" ? (v.dia ? "k2" : "k0") : (v.esito === "sotto" ? "k2" : "k3");
-          var vt = v.esito === "ok" ? (v.dia ? "sistolica a bersaglio, diastolica no" : "a bersaglio") : (v.esito === "sotto" ? "sotto l'intervallo" : "non a bersaglio");
+          var vk = v.esito === "ind" ? "k2" : v.esito === "ok" ? (v.dia ? "k2" : "k0") : (v.esito === "sotto" ? "k2" : "k3");
+          var vt = v.esito === "ind" ? "si decide sulla persona" : v.esito === "ok" ? (v.dia ? "sistolica a bersaglio, diastolica no" : "a bersaglio") : (v.esito === "sotto" ? "sotto l'intervallo" : "non a bersaglio");
           ht += '<div class="esito" style="margin-top:10px">' + chip(vk, vt) + "</div>";
-          ht += nota(v.esito === "ok" ? "ok" : "", v.testo + ".");
+          ht += nota(v.esito === "ok" && !t.prov ? "ok" : "", v.testo + ".");
           if (v.dia) ht += nota("", "Sistolica a bersaglio ma <b>diastolica " + s.tpad + " ≥80</b>: intensificare per una diastolica di 70–79 <b>si può considerare</b> " + cor("IIb", "C") + pg("Rec. Table 18 p. 3966") + ".");
         }
       }
-      ht += nota("inc", "<b>Incoerenza della fonte:</b> il testo dice che il bersaglio è «sempre 120–129/70–79» (p. 3964) e così la Tab. 14; la Rec. Table 18 raccomanda la sistolica 120–129 " + cor("I", "A") + " e lascia la diastolica 70–79 a " + cor("IIb", "C") + ", solo quando la sistolica è già a bersaglio (p. 3966). Lo strumento segue la raccomandazione.");
+      if (t.tipo !== "ind") ht += nota("inc", "<b>Incoerenza della fonte:</b> il testo dice che il bersaglio è «sempre 120–129/70–79» (p. 3964) e così la Tab. 14; la Rec. Table 18 raccomanda la sistolica 120–129 " + cor("I", "A") + " e lascia la diastolica 70–79 a " + cor("IIb", "C") + ", solo quando la sistolica è già a bersaglio (p. 3966). Lo strumento segue la raccomandazione.");
     }
     el("outTgt").innerHTML = ht;
 
@@ -831,6 +886,8 @@ html.js.motore-ko #nomotore{display:block}
     lim.push("La soglia <b>130/80</b> della decisione la fonte la dà in PA d'ambulatorio: lo strumento la applica a quella, anche quando la categoria viene da HBPM o ABPM.");
     lim.push("Solo la <b>media diurna</b> dell'ABPM: 24 h e notte (Tab. 5) e il profilo notturno stanno nella scheda.");
     lim.push("L'<b>HMOD</b> è una casella: quali reperti lo definiscono (§ 7, Fig. 12) lo dice la scheda.");
+    lim.push("<b>Con eGFR &lt;30 il bersaglio non è un numero</b>: si decide sulla persona. Lo strumento non chiede la dialisi né il trapianto di rene, che hanno sezioni a parte (ESC 2026 cuore e rene, p. 25; nel trapiantato 120–129 è I C, p. 72).");
+    lim.push("<b>L'ictus passato non è chiesto.</b> Con una malattia renale, fuori da dialisi e trapianto, dopo un ictus la sistolica 120–129 è I C, non I A" + pk("p. 56") + ".");
     lim.push("Nessun farmaco e nessuna dose: «si inizia il farmaco» rimanda alla scheda e al prontuario terapie per la scelta della combinazione.");
     lim.push("Non valuta la gravidanza, l'emergenza ipertensiva in atto né l'ipertensione resistente: hanno percorsi propri nella fonte.");
     el("limiti").innerHTML = "<li>" + lim.join("</li><li>") + "</li>";
@@ -839,10 +896,11 @@ html.js.motore-ko #nomotore{display:block}
     bar("barCat", k.cat ? NOMI[k.cat][0] : "kx", k.cat ? NOMI[k.cat][1] : "—");
     var ck2 = cf.esito ? ({ fuori:"k0", visite:"k0", screening:"k0", annuale:"k1", conferma:"k2", presto:"k3", emergenza:"k4" }[cf.esito]) : (cf.emergenza ? "k4" : "kx");
     bar("barConf", ck2, cf.esito ? cf.chip : (cf.emergenza ? "escludere l'emergenza" : "—"));
-    bar("barDec", d.esito ? ({ prev:"k0", sv:"k1", svi:"k1", tre:"k3", subito:"k4", considerare:"k3" }[d.esito]) : "kx", d.esito ? d.chip + (d.c ? " · " + d.c + " " + d.l : "") : "—");
+    bar("barDec", d.esito ? ({ prev:"k0", sv:"k1", svi:"k1", tre:"k3", subito:"k4", considerare:"k3", persona:"k2" }[d.esito]) : "kx", d.esito ? d.chip + (d.c ? " · " + d.c + " " + d.l : "") : "—");
     var tchip = "—", tk = "kx";
     if (t.tipo === "ne") { tchip = t.chip; tk = "k0"; }
-    else if (t.tipo) { tchip = t.chip; tk = "k1"; if (t.verifica && t.verifica.esito) { tchip += t.verifica.esito === "ok" ? (t.verifica.dia ? " · PAD no" : " · raggiunto") : (t.verifica.esito === "sotto" ? " · sotto" : " · non raggiunto"); tk = t.verifica.esito === "ok" && !t.verifica.dia ? "k0" : "k3"; } }
+    else if (t.tipo === "ind") { tchip = t.chip; tk = "k2"; }
+    else if (t.tipo) { tchip = t.chip + (t.prov ? " provvisorio" : ""); tk = "k1"; if (t.verifica && t.verifica.esito) { tchip += t.verifica.esito === "ok" ? (t.verifica.dia ? " · PAD no" : " · raggiunto") : (t.verifica.esito === "sotto" ? " · sotto" : " · non raggiunto"); tk = t.verifica.esito === "ok" && !t.verifica.dia ? "k0" : "k3"; } if (t.prov) tk = "kx"; }
     bar("barTgt", tk, tchip);
   }
 
