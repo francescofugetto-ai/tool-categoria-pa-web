@@ -845,7 +845,7 @@ html.js.motore-ko #nomotore{display:block}
       if (d.g && k.cat === "el") hd += nota("info", "La raccomandazione vale per ogni età, ma nella PA elevata l'avvio del farmaco resta sempre una scelta clinica individuale e condivisa" + pg("§ 8.4 p. 3963") + ".");
       if (k.cat === "ht" && s.eta !== null && s.eta < ETA_SCORE) hd += nota("info", "Ipertensione prima dei 40 anni: <b>ricerca completa delle cause secondarie</b> " + cor("I", "B") + "; nel giovane obeso si comincia dalla valutazione dell'apnea ostruttiva del sonno" + pg("Rec. Table 21 p. 3969") + ".");
       if (s.egfr !== null && s.egfr >= 1 && s.egfr < EGFR_30 && !s.vita && k.cat !== "ne" && d.esito !== "persona") hd += nota("", "eGFR &lt;30: il testo lo cita fra i rischi competitivi che possono limitare l'aspettativa di vita, e quindi fra i motivi per aspettare i 140/90" + pg("p. 3963") + ". Questo non è automatico: se lo ritieni il caso, spunta «aspettativa di vita limitata». Il <b>bersaglio</b> invece con eGFR &lt;30 è già su misura: passo 6.");
-      if (s.ter === "si" && k.cat !== "ne") hd += nota("info", "In terapia: la decisione qui sopra si legge sulla PA <b>prima</b> del trattamento. La terapia va <b>mantenuta per tutta la vita</b>, anche oltre gli 85 anni, se tollerata " + cor("I", "A") + pg("Rec. Table 17 p. 3963") + ".");
+      if (s.ter === "si") hd += nota("info", "In terapia: la decisione qui sopra si legge sulla PA <b>prima</b> del trattamento" + (k.cat === "ne" ? ". Se la PA scritta al passo 1 è quella di oggi, sotto cura, va al passo 6" : "") + ". La terapia va <b>mantenuta per tutta la vita</b>, anche oltre gli 85 anni, se tollerata " + cor("I", "A") + pg("Rec. Table 17 p. 3963") + ".");
     } else {
       hd += vuoto(d.perche);
       if (s.ter === "si") hd += nota("info", "In terapia: la terapia va <b>mantenuta per tutta la vita</b>, anche oltre gli 85 anni, se tollerata " + cor("I", "A") + pg("Rec. Table 17 p. 3963") + ". Per dire se è a bersaglio basta il passo 6.");
@@ -896,7 +896,9 @@ html.js.motore-ko #nomotore{display:block}
     bar("barCat", k.cat ? NOMI[k.cat][0] : "kx", k.cat ? NOMI[k.cat][1] : "—");
     var ck2 = cf.esito ? ({ fuori:"k0", visite:"k0", screening:"k0", annuale:"k1", conferma:"k2", presto:"k3", emergenza:"k4" }[cf.esito]) : (cf.emergenza ? "k4" : "kx");
     bar("barConf", ck2, cf.esito ? cf.chip : (cf.emergenza ? "escludere l'emergenza" : "—"));
-    bar("barDec", d.esito ? ({ prev:"k0", sv:"k1", svi:"k1", tre:"k3", subito:"k4", considerare:"k3", persona:"k2" }[d.esito]) : "kx", d.esito ? d.chip + (d.c ? " · " + d.c + " " + d.l : "") : "—");
+    /* gia' in terapia: la decisione del passo 5 e' quella di prima della cura, e in alto si legge quella di oggi */
+    if (s.ter === "si") bar("barDec", "k1", "in terapia: si mantiene, se tollerata · I A");
+    else bar("barDec", d.esito ? ({ prev:"k0", sv:"k1", svi:"k1", tre:"k3", subito:"k4", considerare:"k3", persona:"k2" }[d.esito]) : "kx", d.esito ? d.chip + (d.c ? " · " + d.c + " " + d.l : "") : "—");
     var tchip = "—", tk = "kx";
     if (t.tipo === "ne") { tchip = t.chip; tk = "k0"; }
     else if (t.tipo === "ind") { tchip = t.chip; tk = "k2"; }
